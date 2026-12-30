@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Your Data | Ahmad Tamer Kazamel</title>
+<meta name="description" content="Ask a question about your business in plain English. You get the answer, a chart, and the exact database query behind it.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:title" content="Ask Your Data | Ahmad Tamer Kazamel"><meta property="og:description" content="Ask a question about your business in plain English. You get the answer, a chart, and the exact database query behind it."><meta property="og:image" content="https://ahmadt198.github.io/assets/og-en.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="../../../assets/icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/big-shoulders-latin.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/hanken-grotesk-latin.woff2">
+<link rel="stylesheet" href="../../../assets/site.css?v=5ae91dd6">
+</head>
+<body class="pp">
+<a class="skip" href="#main">Skip to the content</a>
+<div class="w"><header><a class="me" href="../../"><b>Ahmad Tamer Kazamel</b></a><a class="lang" lang="ar" hreflang="ar" href="../../../ar/portfolio/projects/ask-your-data/" onclick="this.hash=location.hash">العربية</a><nav><a href="../../#pj">All projects</a></nav></header></div>
+<main id="main"><div class="w"><h1>Ask Your Data</h1><p class="why">Ask a question about your business in plain English. You get the answer, a chart, and the exact database query behind it.</p>
+<div class="links"><a href="https://ask-your-data-one.vercel.app">Try it live</a><a href="https://ask-your-data-one.vercel.app/ask-your-data-demo.mp4">Watch the video</a><a href="https://github.com/AhmadT198/ask-your-data">See the code</a></div>
+<div class="sl" role="group" aria-label="Pictures: Ask Your Data"><div class="tr" tabindex="0"><img src="../../../assets/img/ask-1.webp" width="1600" height="1000" alt="The main page: ask in plain English, get an answer and a chart"><img src="../../../assets/img/ask-2.webp" width="1600" height="1000" loading="lazy" alt="Every answer can show the query behind it"><img src="../../../assets/img/ask-3.webp" width="1600" height="1000" loading="lazy" alt="Ask it to delete data, and it refuses"><img src="../../../assets/img/ask-4.webp" width="1600" height="1000" loading="lazy" alt="It sums up a long support ticket and suggests the next step"></div><div class="ct2"><p class="cp" aria-live="polite"></p><span class="no"></span><button type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+<section class="sec"><h2>The problem</h2><div><p>The answers a team needs are often in its database, but getting them out takes someone who writes SQL. So people wait, or decide without the number.</p><p>An AI can write those queries. But it can also get a number wrong, read data it shouldn’t, or be talked into changing something.</p></div></section>
+<section class="sec"><h2>What I built</h2><div><ul><li>It turns your question into a database query, runs it, and answers with a sentence and a chart.</li><li>It works with a PostgreSQL database, and with Excel, CSV and Google Sheets files you import. One question can use both.</li><li>It sums up long support tickets and suggests the next step. A person confirms any change.</li><li>You can also ask it from Claude, with the same checks.</li></ul></div></section>
+<section class="sec"><h2>When something goes wrong</h2><div><h3>Someone asks it to delete data</h3><p>Every query is checked before it runs, and the database login behind it can only read.</p><h3>The AI makes up a number</h3><p>If a number in its sentence isn’t in the result, the sentence is replaced with a plain one built from the data.</p><h3>A query is too heavy</h3><p>Each one is limited to 3 seconds and 200 rows, so one question can’t slow the database down.</p><h3>The AI misunderstands you</h3><p>You can open the query behind every answer and see exactly what it counted.</p></div></section>
+<section class="sec"><h2>Results</h2><div><h3>38 questions, twice</h3><p>I tested it with 38 questions that have known answers. It got all 38 right, twice in a row. Earlier rounds got one to three wrong, and most of those mistakes are now blocked in the code.</p><h3>Ticket summaries</h3><p>The same check covers 163 ticket summaries, and 162 pass.</p><h3>Cost</h3><p>On a small paid AI model, 100 questions would cost about 4 cents.</p></div></section>
+<section class="sec"><h2>What this doesn’t prove</h2><div><p>The company is invented, and so is every ticket, customer and technician.</p><p>An AI can still misread a question it hasn’t been tested on. Some questions can also be read two ways: “revenue per month” could go by the date a ticket was opened or closed. The AI picks one, and the query shows which.</p></div></section></div>
+<section class="w end"><h2>Need something similar?</h2><p>Ask me on the site where you found this page.</p></section></main>
+<footer class="w small"><a href="../../../assets/licences.txt">Fonts and icons: licences</a></footer>
+<script src="../../../assets/slides.js?v=ad063e48"></script>
+<script src="../../../assets/dots.js?v=7773c9ad"></script>
+</body></html>
