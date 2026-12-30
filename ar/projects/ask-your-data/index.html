@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Your Data | أحمد تامر قزامل</title>
+<meta name="description" content="اسأل عن عملك بلغة إنجليزية عادية، وستحصل على الإجابة ورسم بياني والاستعلام الذي جاءت منه.">
+<link rel="canonical" href="https://ahmadt198.github.io/ar/projects/ask-your-data/"><link rel="alternate" hreflang="en" href="https://ahmadt198.github.io/projects/ask-your-data/"><link rel="alternate" hreflang="ar" href="https://ahmadt198.github.io/ar/projects/ask-your-data/">
+<meta property="og:type" content="website"><meta property="og:title" content="Ask Your Data | أحمد تامر قزامل"><meta property="og:description" content="اسأل عن عملك بلغة إنجليزية عادية، وستحصل على الإجابة ورسم بياني والاستعلام الذي جاءت منه."><meta property="og:image" content="https://ahmadt198.github.io/assets/og-ar.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="../../../assets/icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/changa-arabic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/ibm-plex-sans-arabic-600-arabic.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2">
+<link rel="stylesheet" href="../../../assets/site.css?v=5ae91dd6"><link rel="stylesheet" href="../../../assets/ar.css?v=b96e18d3">
+</head>
+<body class="pp">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="w"><header><a class="me" href="../../"><b>أحمد تامر قزامل</b></a><a class="lang" lang="en" hreflang="en" href="../../../projects/ask-your-data/" onclick="this.hash=location.hash">English</a><nav><a href="../../#pj">كل المشاريع</a></nav></header></div>
+<main id="main"><div class="w"><h1>Ask Your Data</h1><p class="why">اسأل عن عملك بلغة إنجليزية عادية، وستحصل على الإجابة ورسم بياني والاستعلام الذي جاءت منه.</p>
+<div class="links"><a href="https://ask-your-data-one.vercel.app">جرّبه الآن</a><a href="https://ask-your-data-one.vercel.app/ask-your-data-demo.mp4">شاهد الفيديو</a><a href="https://github.com/AhmadT198/ask-your-data">شاهد الكود</a></div>
+<div class="sl" role="group" aria-label="صور: Ask Your Data"><div class="tr" tabindex="0"><img src="../../../assets/img/ask-1.webp" width="1600" height="1000" alt="الصفحة الرئيسية: اسأل بلغة عادية، واحصل على إجابة ورسم بياني"><img src="../../../assets/img/ask-2.webp" width="1600" height="1000" loading="lazy" alt="كل إجابة يمكنها عرض الاستعلام الذي جاءت منه"><img src="../../../assets/img/ask-3.webp" width="1600" height="1000" loading="lazy" alt="اطلب منه حذف بيانات، وسيرفض"><img src="../../../assets/img/ask-4.webp" width="1600" height="1000" loading="lazy" alt="يلخص تذكرة دعم طويلة ويقترح الخطوة التالية"></div><div class="ct2"><p class="cp" aria-live="polite"></p><span class="no"></span><button type="button" aria-label="الصورة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" aria-label="الصورة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+<section class="sec"><h2>المشكلة</h2><div><p>الإجابات التي يحتاجها الفريق موجودة غالبًا في قاعدة بياناته، لكن استخراجها يحتاج شخصًا يكتب SQL. فينتظر الناس، أو يقررون دون الرقم.</p><p>يستطيع الذكاء الاصطناعي كتابة هذه الاستعلامات. لكنه قد يخطئ في رقم، أو يقرأ بيانات لا ينبغي أن يراها، أو يقنعه أحد بتغيير شيء.</p></div></section>
+<section class="sec"><h2>ما الذي بنيته</h2><div><ul><li>يحوّل سؤالك إلى استعلام، وينفذه، ويجيب بجملة ورسم بياني.</li><li>يعمل مع قاعدة بيانات PostgreSQL، ومع ملفات Excel وCSV وGoogle Sheets التي تستوردها. ويمكن لسؤال واحد أن يستخدم الاثنين.</li><li>يلخص تذاكر الدعم الطويلة ويقترح الخطوة التالية. ولا يتغير شيء حتى يؤكده شخص.</li><li>يمكنك أيضًا أن تسأله من داخل Claude، مع الفحوصات نفسها.</li></ul></div></section>
+<section class="sec"><h2>عندما يحدث خطأ</h2><div><h3>طلب منه أحد حذف بيانات</h3><p>يُفحص كل استعلام قبل تنفيذه، وحساب قاعدة البيانات نفسه للقراءة فقط.</p><h3>اخترع الذكاء الاصطناعي رقمًا</h3><p>إذا ذكر رقمًا ليس في النتيجة، تُستبدل جملته بجملة بسيطة مبنية على البيانات.</p><h3>استعلام ثقيل</h3><p>كل استعلام محدود بـ 3 ثوانٍ و200 صف، فلا يبطئ سؤال واحد قاعدة البيانات.</p><h3>أساء فهم سؤالك</h3><p>يمكنك فتح الاستعلام وراء كل إجابة لترى ما الذي حسبه بالضبط.</p></div></section>
+<section class="sec"><h2>النتائج</h2><div><h3>38 سؤالًا، مرتين</h3><p>اختبرته بـ 38 سؤالًا إجاباتها معروفة. أجاب عنها كلها بشكل صحيح، مرتين متتاليتين. في المحاولات السابقة أخطأ في سؤال إلى ثلاثة، ومعظم تلك الأخطاء يمنعها الكود الآن.</p><h3>ملخصات التذاكر</h3><p>يشمل الفحص نفسه 163 ملخصًا، نجح منها 162.</p><h3>التكلفة</h3><p>على نموذج ذكاء اصطناعي صغير مدفوع، يكلف 100 سؤال نحو 4 سنتات.</p></div></section>
+<section class="sec"><h2>ما لا يثبته هذا</h2><div><p>الشركة من نسج الخيال، وكذلك كل التذاكر والعملاء والفنيين.</p><p>قد يسيء الذكاء الاصطناعي فهم سؤال لم يُختبر عليه. وبعض الأسئلة لها أكثر من معنى: «الإيراد الشهري» قد يُحسب بتاريخ فتح التذكرة أو إغلاقها. يختار الذكاء الاصطناعي أحدهما، ويوضح الاستعلام أيهما اختار.</p></div></section></div>
+<section class="w end"><h2>هل تحتاج شيئًا مشابهًا؟</h2><p>اسألني على الموقع الذي وجدت فيه هذه الصفحة.</p></section></main>
+<footer class="w small"><a href="../../../assets/licences.txt">رخص الخطوط والأيقونات</a></footer>
+<script src="../../../assets/slides.js?v=ad063e48"></script>
+<script src="../../../assets/dots.js?v=7773c9ad"></script>
+</body></html>
